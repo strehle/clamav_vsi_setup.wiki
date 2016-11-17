@@ -3,8 +3,8 @@ ClamSAP adapters
 The OS project https://sourceforge.net/projects/clamsap/ provides 2 Virus Scan Adapters.
 The problem with this is, it often confuses the system administrators. 
 Therefore I want provide a brief overview of what integration should be installed in which situation.
-ClamSAP provides the libraries:
-1.(lib)clamsap.(shared)
+ClamSAP provides the libraries:>
+1.(lib)clamsap.(shared) >
 This library is only a middleware interface to load directly the ClamAV shared library including the siguture files. This means, ClamAV must be installed on this system. The clamsap and clamav shared libraries must have the same platform architecture, e.g. Linux x64 clamav needs a x64 version of clamsap.
 
 Check the availability of this with executing "clamscan", because this command uses libclamav.so.
